@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English Education</title>
+    
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700&family=Comfortaa:wght@400;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="english-page">
+
+    
+<!-- Kembali -->
+<a href="index.html" class="back-button">← Kembali</a>
+
+<!-- Tajuk -->
+<section class="english-hero flex-container">
+    
+    <h1 class="teks" id="brand-text">English&nbsp; Education </h1>
+    <p>Learn English in a Fun Way!</p>
+</section>
+
+<!-- Kandungan Utama -->
+<section class="english-content">
+
+    <!-- Kiri: Gambar -->
+    <div class="english-image">
+        <img src="gambar/gambar8.png" alt="English for Kids">
+    </div>
+
+    <!-- Kanan: Teks -->
+    <div class="english-text">
+        <h2>Learning English Is Fun!</h2>
+        <p>
+            Children are introduced to English
+            through fun, simple and enjoyable
+            learning activities.
+        </p>
+
+        <ul class="english-list">
+            <li>READ EASY 🔤</li>
+            <li>PIIONICS 💬</li>
+            <li>READING SCHEME</li>
+            <li>LADYBIRD KEY WORD 📖</li>
+            <li>SPELLING 😊</li>
+        </ul>
+    </div>
+
+</section>
+
+<!-- Gambar Tengah -->
+<section class="english-bottom">
+    <img src="gambar/gambar9.avif" alt="English Activities">
+
+    <h3>Building Confidence in English</h3>
+    <p>
+        Through songs, games and daily conversations,
+        children learn English naturally and happily.
+    </p>
+</section>
+
+    <script>
+  const text = document.getElementById("brand-text");
+  const letters = text.textContent;
+  text.textContent = "";
+
+  [...letters].forEach((char, index) => {
+    const span = document.createElement("span");
+    span.textContent = char;
+    span.classList.add("letter");
+    span.style.animationDelay = `${index * 0.15}s`;
+    text.appendChild(span);
+  });
+</script>
+
+       <footer>
+    <p>© 2026 Tadika Al-Huda. Hak Cipta Terpelihara.</p>
+</footer>
+
+</body>
+</html>

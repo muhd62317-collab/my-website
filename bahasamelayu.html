@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bahasa Melayu</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700&family=Comfortaa:wght@400;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="melayu-page">
+
+<!-- Kembali -->
+<a href="index.html" class="back-button">← Kembali</a>
+
+<!-- Tajuk -->
+<section class="melayu-hero">
+    <h1 Id="brand-text">Bahasa Melayu</h1>
+    <p>Mari belajar bahasa kebangsaan kita . </p>
+</section>
+
+<!-- Kandungan Utama -->
+<section class="melayu-content">
+
+    <!-- Kiri: Gambar -->
+    <div class="melayu-image">
+        <img src="gambar/gambar11.png" alt="Islam Untuk Kanak-Kanak">
+    </div>
+
+    <!-- Kanan: Teks -->
+    <div class="melayu-text">
+        <h2>Bahasa melayu itu mudah</h2>
+        <p>
+            Kami menyediakan anak-anak belajar , bermain dan membesar dalam suasana ceria ,
+            selamat dan penuh kasih sayang . Kami turut memberikan asuhan mesra dan pendidikan
+            yang berkualiti untuk membantu anak membesar dengan gembira . 
+        </p>
+
+        <ul class="melayu-list">
+            <li>BACALAH ANAKKU</li>
+            <li>TEKNIK MEMBACA</li>
+
+        </ul>
+    </div>
+
+</section>
+
+<!-- Gambar Tengah -->
+<section class="melayu-bottom">
+    <img src="gambar/gambar12.jpg" alt="Aktiviti Islamik Tadika">
+
+    <h3>Bahasa jiwa , Bangsa . </h3>
+    <p>
+        Bahasa Malaysia Asas Jati Diri dan Pembentukan Anak Bangsa . 
+        Bahasa Malaysia Tonggak Pembentukan Sahsiah Anak-Anak . 
+    </p>
+</section>
+
+        <script>
+  const text = document.getElementById("brand-text");
+  const letters = text.textContent;
+  text.textContent = "";
+
+  [...letters].forEach((char, index) => {
+    const span = document.createElement("span");
+    span.textContent = char;
+    span.classList.add("letter");
+    span.style.animationDelay = `${index * 0.15}s`;
+    text.appendChild(span);
+  });
+</script>
+
+       <footer>
+    <p>© 2026 Tadika Al-Huda. Hak Cipta Terpelihara.</p>
+</footer>
+
+</body>
+</html>

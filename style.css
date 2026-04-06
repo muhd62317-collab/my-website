@@ -1,0 +1,185 @@
+/* 🌈 TADIKA AL-HUDA - PASTEL THEME */
+
+:root {
+    --primary-bg: #fdf6e3;
+    --card-bg: #ffffff;
+    --text-color: #5d5d5d;
+    --accent-color: #ff9a9e;
+    --pastel-blue: #a1c4fd;
+    --pastel-green: #c2e9fb;
+    --pastel-yellow: #fef9d7;
+    --pastel-purple: #d4fc79;
+    --bubble-color: rgba(255, 255, 255, 0.4);
+    --font-main: 'Comfortaa', cursive;
+    --font-heading: 'Baloo 2', cursive;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: var(--primary-bg);
+    color: var(--text-color);
+    font-family: var(--font-main);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+h1, h2, h3 {
+    font-family: var(--font-heading);
+    color: #444;
+}
+
+/* 🔙 Back Button */
+.back-button {
+    display: inline-block;
+    padding: 10px 20px;
+    margin: 20px;
+    background: var(--accent-color);
+    color: white;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: bold;
+    transition: transform 0.3s;
+}
+
+.back-button:hover {
+    transform: scale(1.1);
+}
+
+/* 🏠 Hero Sections */
+section[class$="-hero"] {
+    padding: 60px 20px;
+    text-align: center;
+    background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%);
+    border-radius: 0 0 50px 50px;
+    color: white;
+}
+
+section[class$="-hero"] h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+    color: white;
+}
+
+/* 📦 Container & Layout */
+.flex-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    padding: 40px 20px;
+}
+
+/* 📝 Content Sections */
+section[class$="-content"] {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.islam-image, .art-image, .arabic-image, .melayu-image, .english-image {
+    flex: 1;
+    min-width: 300px;
+    text-align: center;
+}
+
+.islam-image img, .art-image img, .arabic-image img, .melayu-image img, .english-image img {
+    max-width: 100%;
+    border-radius: 30px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.islam-text, .art-text, .arabic-text, .melayu-text, .english-text {
+    flex: 1;
+    min-width: 300px;
+}
+
+/* ⭐ Lists */
+ul[class$="-list"] {
+    list-style: none;
+    margin-top: 20px;
+}
+
+ul[class$="-list"] li {
+    background: var(--pastel-yellow);
+    margin-bottom: 10px;
+    padding: 10px 20px;
+    border-radius: 15px;
+    font-weight: 600;
+}
+
+ul[class$="-list"] li::before {
+    content: "⭐ ";
+}
+
+/* 📍 Cards (Pakej, Lokasi, Hubungi) */
+.pakej-card, .lokasi-card, .contact-card {
+    background: var(--card-bg);
+    padding: 30px;
+    border-radius: 30px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    text-align: center;
+    width: 300px;
+    transition: transform 0.3s;
+}
+
+.pakej-card:hover, .lokasi-card:hover, .contact-card:hover {
+    transform: translateY(-10px);
+}
+
+.pakej-card h2 { color: #ff6b6b; }
+.pakej-card ul { list-style: none; text-align: left; margin-top: 15px; }
+.pakej-card li { margin-bottom: 8px; font-size: 0.9rem; }
+
+/* 🌊 Bottom Sections */
+section[class$="-bottom"] {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+section[class$="-bottom"] img {
+    max-width: 600px;
+    width: 100%;
+    border-radius: 30px;
+    margin-bottom: 20px;
+}
+
+/* 🎞️ Animations */
+.letter {
+    display: inline-block;
+    animation: bounce 0.8s infinite alternate;
+}
+
+@keyframes bounce {
+    from { transform: translateY(0); }
+    to { transform: translateY(-10px); }
+}
+
+/* 🎈 Bubbles Background (Simulated) */
+body::before {
+    content: "";
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: radial-gradient(circle at 10% 20%, var(--bubble-color) 2%, transparent 3%),
+                radial-gradient(circle at 80% 50%, var(--bubble-color) 4%, transparent 5%),
+                radial-gradient(circle at 40% 80%, var(--bubble-color) 3%, transparent 4%);
+    z-index: -1;
+}
+
+/* 📱 Responsive */
+@media (max-width: 768px) {
+    section[class$="-hero"] h1 { font-size: 2rem; }
+    .flex-container { flex-direction: column; }
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #eee;
+    margin-top: 50px;
+}
