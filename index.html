@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tadika Al-Huda | Ceria & Pintar</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700&family=Comfortaa:wght@400;600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .nav-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            padding: 40px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        .nav-item {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            text-align: center;
+            text-decoration: none;
+            color: #444;
+            font-family: 'Baloo 2', cursive;
+            font-size: 1.2rem;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: all 0.3s ease;
+            border-bottom: 5px solid #eee;
+        }
+        .nav-item:hover {
+            transform: translateY(-5px);
+            border-bottom-color: var(--accent-color);
+        }
+        .home-hero {
+            background: linear-gradient(135deg, #a1c4fd 0%, #c2e9fb 100%) !important;
+        }
+        .logo-container {
+            text-align: center;
+            padding: 20px;
+        }
+        .logo-container img {
+            max-width: 150px;
+            border-radius: 50%;
+        }
+    </style>
+</head>
+<body>
+
+<section class="home-hero home-page-hero" style="padding: 60px 20px; text-align: center; color: white; border-radius: 0 0 50px 50px;">
+    <div class="logo-container">
+        <img src="gambar/gmabar_logo.png" alt="Logo Tadika Al-Huda">
+    </div>
+    <h1 id="brand-text">Tadika Al-Huda</h1>
+    <p>Selamat Datang ke Syurga Kecil Kami! 🌈</p>
+</section>
+
+<div class="nav-grid">
+    <a href="kenali.html" class="nav-item" style="background: #fff5f5;">👋 Kenali Kami</a>
+    <a href="agamaislam.html" class="nav-item" style="background: #f0fff4;">🌙 Agama Islam</a>
+    <a href="bahasamelayu.html" class="nav-item" style="background: #fffaf0;">🇲🇾 Bahasa Melayu</a>
+    <a href="english.html" class="nav-item" style="background: #f0f5ff;">🇬🇧 English</a>
+    <a href="bahasaarab.html" class="nav-item" style="background: #f5f0ff;">📚 Bahasa Arab</a>
+    <a href="art.html" class="nav-item" style="background: #fff0f5;">🎨 Seni Kreatif</a>
+    <a href="montessori.html" class="nav-item" style="background: #f0ffff;">🧩 Montessori</a>
+    <a href="pakej.html" class="nav-item" style="background: #fdf6e3;">💰 Pakej & Yuran</a>
+    <a href="lokasi.html" class="nav-item" style="background: #fef9d7;">📍 Lokasi</a>
+    <a href="hubungi.html" class="nav-item" style="background: #ffe4e1;">📞 Hubungi</a>
+</div>
+
+<section class="flex-container" style="background: white; margin: 40px; border-radius: 30px;">
+    <div class="islam-image">
+        <img src="gambar/gambar1.jpg" alt="Suasana Tadika">
+    </div>
+    <div class="islam-text">
+        <h2>Pendidikan Awal Yang Ceria</h2>
+        <p>Kami menyediakan persekitaran yang selamat dan menyeronokkan untuk anak-anak anda meneroka dunia ilmu dengan penuh kasih sayang.</p>
+    </div>
+</section>
+
+<script>
+    const text = document.getElementById("brand-text");
+    const letters = text.textContent;
+    text.textContent = "";
+
+    [...letters].forEach((char, index) => {
+        const span = document.createElement("span");
+        span.textContent = char;
+        span.classList.add("letter");
+        span.style.animationDelay = `${index * 0.1}s`;
+        text.appendChild(span);
+    });
+</script>
+
+<footer>
+    <p>© 2026 Tadika Al-Huda. Hak Cipta Terpelihara.</p>
+</footer>
+
+</body>
+</html>
